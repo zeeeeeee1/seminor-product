@@ -1,0 +1,64 @@
+seminar_title: "AIを活用した次世代マーケティングセミナー"
+target_audience: "中小企業経営者、マーケティング担当者"
+duration_minutes: 90
+
+cpa_goals:
+  primary: "無料相談会の申し込み"
+  secondary: "ニュースレター登録"
+  
+structure:
+  - section_title: "イントロダクション: AIマーケティングの現状と未来"
+    duration_minutes: 10
+    context_points:
+      - "AIがビジネスにもたらす変革の概要"
+      - "データ駆動型アプローチの重要性"
+    related_content_files:
+      - "intro_overview.txt"
+      
+  - section_title: "AIによる顧客理解とパーソナライゼーション"
+    duration_minutes: 25
+    context_points:
+      - "顧客データの収集と分析方法"
+      - "パーソナライズされた体験の提供事例"
+      - "機械学習アルゴリズムの基礎（非専門家向け）"
+    related_content_files:
+      - "customer_understanding.txt"
+      - "personalization_case_study.txt"
+      
+  - section_title: "CPA最適化のためのAI戦略"
+    duration_minutes: 30
+    context_points:
+      - "リードスコアリングと予測分析"
+      - "広告運用自動化と効果測定"
+      - "A/Bテストと多変量テストの効率化"
+    related_content_files:
+      - "cpa_optimization.txt"
+      - "ad_automation_guide.txt"
+      
+  - section_title: "質疑応答と今後のステップ"
+    duration_minutes: 15
+    context_points:
+      - "参加者からの質問への回答"
+      - "無料相談会への誘導"
+      - "本日のおさらいとアクションアイテム"
+    related_content_files:
+      - "q_and_a_tips.txt"
+      
+call_to_action:
+  - type: "button"
+    text: "無料相談に申し込む"
+    url: "https://example.com/consultation"
+  - type: "text_link"
+    text: "詳細資料をダウンロード"
+    url: "https://example.com/materials"
+
+structure:
+  - section_title: "Threads運用とバズる要素"
+    duration_minutes: 20
+    context_points:
+      - "Threadsプラットフォームの特性"
+      - "Threadsで注目を集める投稿のコツ"
+      - "Threadsにおけるコミュニティエンゲージメントの重要性"
+    related_content_files:
+      - "threads_strategy.txt"
+      - "threads_buzz_factors.txt"
